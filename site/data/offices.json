@@ -1,0 +1,72 @@
+[
+ {
+  "office_area": "Mahadevapura zone",
+  "payments": 780,
+  "paid": 5871800765.0
+ },
+ {
+  "office_area": "South zone",
+  "payments": 627,
+  "paid": 4853669988.0
+ },
+ {
+  "office_area": "East zone",
+  "payments": 735,
+  "paid": 4849359567.0
+ },
+ {
+  "office_area": "West zone",
+  "payments": 598,
+  "paid": 4560720132.0
+ },
+ {
+  "office_area": "Bommanahalli zone",
+  "payments": 524,
+  "paid": 4121602139.0
+ },
+ {
+  "office_area": "Yelahanka zone",
+  "payments": 339,
+  "paid": 3076773824.0
+ },
+ {
+  "office_area": "Rajarajeshwari Nagar zone",
+  "payments": 201,
+  "paid": 2750774335.0
+ },
+ {
+  "office_area": "City-wide office",
+  "payments": 170,
+  "paid": 2064884923.0
+ },
+ {
+  "office_area": "Dasarahalli zone",
+  "payments": 83,
+  "paid": 751299152.0
+ },
+ {
+  "office_area": "East Corporation",
+  "payments": 24,
+  "paid": 535054952.0
+ },
+ {
+  "office_area": "West Corporation",
+  "payments": 60,
+  "paid": 389934361.0
+ },
+ {
+  "office_area": "Central Corporation",
+  "payments": 22,
+  "paid": 169855686.0
+ },
+ {
+  "office_area": "North Corporation",
+  "payments": 16,
+  "paid": 99516727.0
+ },
+ {
+  "office_area": "South Corporation",
+  "payments": 5,
+  "paid": 54929445.0
+ }
+]

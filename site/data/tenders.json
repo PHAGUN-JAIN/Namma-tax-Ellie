@@ -1,0 +1,86 @@
+[
+ {
+  "corporation": "Central",
+  "category": "WORKS",
+  "tenders": 248,
+  "estimated": 4530731043.33
+ },
+ {
+  "corporation": "Central",
+  "category": "SERVICES",
+  "tenders": 171,
+  "estimated": 1144359692.44
+ },
+ {
+  "corporation": "Central",
+  "category": "GOODS",
+  "tenders": 5,
+  "estimated": 26177417.91
+ },
+ {
+  "corporation": "East",
+  "category": "WORKS",
+  "tenders": 457,
+  "estimated": 2946002079.44
+ },
+ {
+  "corporation": "East",
+  "category": "SERVICES",
+  "tenders": 71,
+  "estimated": 1128708451.45
+ },
+ {
+  "corporation": "North",
+  "category": "WORKS",
+  "tenders": 364,
+  "estimated": 5799887692.09
+ },
+ {
+  "corporation": "North",
+  "category": "SERVICES",
+  "tenders": 113,
+  "estimated": 465261449.0
+ },
+ {
+  "corporation": "North",
+  "category": "GOODS",
+  "tenders": 5,
+  "estimated": 16036871.16
+ },
+ {
+  "corporation": "South",
+  "category": "WORKS",
+  "tenders": 378,
+  "estimated": 3952696667.63
+ },
+ {
+  "corporation": "South",
+  "category": "SERVICES",
+  "tenders": 77,
+  "estimated": 1570935403.43
+ },
+ {
+  "corporation": "South",
+  "category": "GOODS",
+  "tenders": 1,
+  "estimated": 6974250.0
+ },
+ {
+  "corporation": "West",
+  "category": "WORKS",
+  "tenders": 334,
+  "estimated": 6045356324.44
+ },
+ {
+  "corporation": "West",
+  "category": "SERVICES",
+  "tenders": 94,
+  "estimated": 1113114079.45
+ },
+ {
+  "corporation": "West",
+  "category": "GOODS",
+  "tenders": 7,
+  "estimated": 36240965.74
+ }
+]

@@ -1,0 +1,838 @@
+[
+ {
+  "department": "Roads & Infrastructure",
+  "payments": 1565,
+  "paid": 12957320422.0,
+  "heads": 25,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P3726",
+    "name": "Zonal Public Works - POW Works -60per for  Annual Maintenance and Re-asphalting of roads in Ward jurisdiction -Escrow Account - Old Ward Rs.1.20 Cr per ward and Rs.1.80 Cr for new wards",
+    "paid": 3498208564.0
+   },
+   {
+    "code": "P2902",
+    "name": "Strenthening and widening of Arterial and Sub-arterial roads in Road Infrastructure Division in all the 8 zones of BBMP (Est Cost: Rs 300 Cr)",
+    "paid": 1636210638.0
+   },
+   {
+    "code": "340203",
+    "name": "Special Infrastructure Project Grant",
+    "paid": 1546405004.0
+   },
+   {
+    "code": "220602",
+    "name": "Repairs & Maintenance Arterial and Sub Arterial Roads",
+    "paid": 1207102368.0
+   },
+   {
+    "code": "P3744",
+    "name": "CM Nava Nagarothana- Road Development",
+    "paid": 1102751901.0
+   },
+   {
+    "code": "P3158",
+    "name": "SIP Infrastructure Project works",
+    "paid": 990970527.0
+   },
+   {
+    "code": "P3746",
+    "name": "CM Nava Nagarothana- Construction of Grade Separator",
+    "paid": 638489145.0
+   },
+   {
+    "code": "P3867",
+    "name": "SIP- Restoration of 110 villages roads dug up by BWSSB for water supply works",
+    "paid": 483183801.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-04",
+    "paid": 857024126.0
+   },
+   {
+    "m": "2026-05",
+    "paid": 2141373063.0
+   },
+   {
+    "m": "2026-06",
+    "paid": 2288044059.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 1735200376.0
+   },
+   {
+    "m": "2026-08",
+    "paid": 1776233831.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 1225366659.0
+   },
+   {
+    "m": "2026-10",
+    "paid": 2621587822.0
+   },
+   {
+    "m": "2026-11",
+    "paid": 312490486.0
+   }
+  ]
+ },
+ {
+  "department": "Grants & Ward Works (multi-purpose)",
+  "payments": 915,
+  "paid": 10713930202.0,
+  "heads": 16,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P3877",
+    "name": "Amruth Nagarothana",
+    "paid": 5235924200.0
+   },
+   {
+    "code": "P3075",
+    "name": "Special comprehensive development works in Bangalore city (Bangalore city in charge Minister Discretionary Grants)",
+    "paid": 2400161218.0
+   },
+   {
+    "code": "P0190",
+    "name": "Works sanctioned by Hon Mayor",
+    "paid": 806145734.0
+   },
+   {
+    "code": "P3927",
+    "name": "C M Special Grant under GOK",
+    "paid": 722836125.0
+   },
+   {
+    "code": "340304",
+    "name": "World Bank Extranally Aided Project",
+    "paid": 673676160.0
+   },
+   {
+    "code": "P3898",
+    "name": "Development/Improvement of Ward Works Rs.1.25 Cr per ward Total 243 Wards",
+    "paid": 477424688.0
+   },
+   {
+    "code": "P0541",
+    "name": "Commissioner Discretionary Grants",
+    "paid": 469103611.0
+   },
+   {
+    "code": "P2178",
+    "name": "Works sanctioned by Dy. Mayor",
+    "paid": 341506139.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-04",
+    "paid": 1343197013.0
+   },
+   {
+    "m": "2026-05",
+    "paid": 700073889.0
+   },
+   {
+    "m": "2026-06",
+    "paid": 891457932.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 2105618547.0
+   },
+   {
+    "m": "2026-08",
+    "paid": 1763026704.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 945994461.0
+   },
+   {
+    "m": "2026-10",
+    "paid": 2028160995.0
+   },
+   {
+    "m": "2026-11",
+    "paid": 936400661.0
+   }
+  ]
+ },
+ {
+  "department": "Storm Water Drains",
+  "payments": 230,
+  "paid": 4517240004.0,
+  "heads": 12,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P3879",
+    "name": "Emergency Grants for Storm Water Drain Imporvement",
+    "paid": 3110125917.0
+   },
+   {
+    "code": "P3812",
+    "name": "SWD Emergency Repairs Works",
+    "paid": 566044175.0
+   },
+   {
+    "code": "P3607",
+    "name": "Annual Maintenance of Storm Water Drains-Escrow Account",
+    "paid": 163730000.0
+   },
+   {
+    "code": "220702",
+    "name": "Repairs & Maintenance of Storm Water Drains",
+    "paid": 120361349.0
+   },
+   {
+    "code": "P3745",
+    "name": "CM Nava Nagarothana- Storm Water Drain Development",
+    "paid": 111780409.0
+   },
+   {
+    "code": "P2349",
+    "name": "Remodelling of Vrishabhavathi Valley (Non Jnnurm Works",
+    "paid": 12925696.0
+   },
+   {
+    "code": "P3297",
+    "name": "14th Finance Commission Grants - SWD Works",
+    "paid": 9075440.0
+   },
+   {
+    "code": "P2348",
+    "name": "Deposit Contribution Works",
+    "paid": 2717540.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-04",
+    "paid": 902958683.0
+   },
+   {
+    "m": "2026-05",
+    "paid": 837264679.0
+   },
+   {
+    "m": "2026-06",
+    "paid": 723065055.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 541902658.0
+   },
+   {
+    "m": "2026-08",
+    "paid": 963803049.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 131081304.0
+   },
+   {
+    "m": "2026-10",
+    "paid": 337563279.0
+   },
+   {
+    "m": "2026-11",
+    "paid": 79601297.0
+   }
+  ]
+ },
+ {
+  "department": "Other",
+  "payments": 333,
+  "paid": 1616953942.0,
+  "heads": 71,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P2415",
+    "name": "Reserve fund for TandF Committee",
+    "paid": 204846525.0
+   },
+   {
+    "code": "P1802",
+    "name": "Water Supply New Areas",
+    "paid": 154341513.0
+   },
+   {
+    "code": "P3588",
+    "name": "Developmental works at Dasarahalli, Hebbala, RR Nagar, K.R.Pura, Jayanagar, BTM, Chamarajpet, Govindarajanagar Assembly constituencies Rs.20.00 Cr each constituencies",
+    "paid": 135364682.0
+   },
+   {
+    "code": "P1771",
+    "name": "Zone Works - POW Works",
+    "paid": 125083103.0
+   },
+   {
+    "code": "P3591",
+    "name": "Special Developmental works at ward no. 18,82,94,116,134,189,128,196,181,96 (Each Ward 10 Cr)",
+    "paid": 110578554.0
+   },
+   {
+    "code": "P3739",
+    "name": "Special development works in Ward No. 01, 03, 04, 05, 09, 10, 13, 15, 17, 19, 20, 26, 27, 28, 29, 34, 35, 36, 39, 43, 45, 46, 51, 52, 57, 64, 65, 71, 79, 83, 85, 88, 89,93, 96, 100, 101, 103,104, 105, 108, 109, 111, 114, 115, 119, 123, 124, 125, 126, 127, 128, 129, 130, 132, 133, 137, 138, 142, 143, 146, 149, 150, 154, 155, 156, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 170, 173, 174, 175, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 191, 193, 194, 195, 196  ( Total 98 wards 2.50 crors for each ward)",
+    "paid": 93523334.0
+   },
+   {
+    "code": "P3582",
+    "name": "Development works at  surrounding KCDC",
+    "paid": 76326488.0
+   },
+   {
+    "code": "P3853",
+    "name": "Special Development works at Yelahanka, KR Puram, Yeshwanthpura, Mahadevapura, Bommanahalli, Bangalore South, Rajarajeshwarinagar Constituencies (Rs. 20.00 Crores per constituency)",
+    "paid": 68220563.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-04",
+    "paid": 81125224.0
+   },
+   {
+    "m": "2026-05",
+    "paid": 229662574.0
+   },
+   {
+    "m": "2026-06",
+    "paid": 289454272.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 200011628.0
+   },
+   {
+    "m": "2026-08",
+    "paid": 276440084.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 155693347.0
+   },
+   {
+    "m": "2026-10",
+    "paid": 273364863.0
+   },
+   {
+    "m": "2026-11",
+    "paid": 111201950.0
+   }
+  ]
+ },
+ {
+  "department": "Lakes",
+  "payments": 245,
+  "paid": 1467182292.0,
+  "heads": 22,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P3918",
+    "name": "Brand Bengaluru - Green Bengaluru",
+    "paid": 415916973.0
+   },
+   {
+    "code": "P3868",
+    "name": "Fencing of Lakes",
+    "paid": 175011852.0
+   },
+   {
+    "code": "P2741",
+    "name": "Improvements of Lakes under GoK Grants",
+    "paid": 121761801.0
+   },
+   {
+    "code": "221802",
+    "name": "Lake Maintenance Expenses",
+    "paid": 49307253.0
+   },
+   {
+    "code": "P3664",
+    "name": "Improvements and Developemt of Lake in K.R.Puram Assembly Constituency",
+    "paid": 42826025.0
+   },
+   {
+    "code": "P3028",
+    "name": "Maintenance of Lakes current works",
+    "paid": 42180024.0
+   },
+   {
+    "code": "340305",
+    "name": "Eastern Periphery Bund Improvement and Desilting of Ulsoor Lake Bed, Bengaluru Ward 121",
+    "paid": 41427415.0
+   },
+   {
+    "code": "P3781",
+    "name": "Development of Hulimavu Lake 1st Stage",
+    "paid": 35847904.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-04",
+    "paid": 132110884.0
+   },
+   {
+    "m": "2026-05",
+    "paid": 217846892.0
+   },
+   {
+    "m": "2026-06",
+    "paid": 182377212.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 245427382.0
+   },
+   {
+    "m": "2026-08",
+    "paid": 195892670.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 165171483.0
+   },
+   {
+    "m": "2026-10",
+    "paid": 160577582.0
+   },
+   {
+    "m": "2026-11",
+    "paid": 167778187.0
+   }
+  ]
+ },
+ {
+  "department": "Welfare",
+  "payments": 163,
+  "paid": 1297142780.0,
+  "heads": 6,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P1878",
+    "name": "18per - Works (Bhagyajyothi, Sooru / Neeru Yojane and General) (54 Lakhs / New Wards)",
+    "paid": 532760594.0
+   },
+   {
+    "code": "330501",
+    "name": "SC/ST Welfare Fund",
+    "paid": 518555716.0
+   },
+   {
+    "code": "330502",
+    "name": "OBC/BCM Welfare Fund",
+    "paid": 228183699.0
+   },
+   {
+    "code": "P3727",
+    "name": "SC-SP/TSP Mukyamantrigala Nava Bengaluru Yojane",
+    "paid": 14536252.0
+   },
+   {
+    "code": "P3289",
+    "name": "Welfare Schemes for Senior Citizens",
+    "paid": 2684069.0
+   },
+   {
+    "code": "P3717",
+    "name": "Developmental works at SC/ST areas in Mahalakshmi Layout  Assembly Constituency",
+    "paid": 422450.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-04",
+    "paid": 343973880.0
+   },
+   {
+    "m": "2026-05",
+    "paid": 416869259.0
+   },
+   {
+    "m": "2026-06",
+    "paid": 31505910.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 98668728.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 246883983.0
+   },
+   {
+    "m": "2026-10",
+    "paid": 158319554.0
+   },
+   {
+    "m": "2026-11",
+    "paid": 921466.0
+   }
+  ]
+ },
+ {
+  "department": "Electrical",
+  "payments": 554,
+  "paid": 549442917.0,
+  "heads": 19,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P1828",
+    "name": "Provision of Additional Fittings Streetlights",
+    "paid": 166793620.0
+   },
+   {
+    "code": "P0300",
+    "name": "M and R to Street Lights - Replacement of Burnt Bulbs etc. (Package)",
+    "paid": 160733499.0
+   },
+   {
+    "code": "P0298",
+    "name": "M and R to Electrical Installations in Parks and Gardens, Playgrounds, Burial Grounds",
+    "paid": 55929192.0
+   },
+   {
+    "code": "P3796",
+    "name": "Construction of New Burrial and Burning Ghats/Electrical Cremotirum in New Zones",
+    "paid": 50248071.0
+   },
+   {
+    "code": "P0294",
+    "name": "M and R to Electrical Inst in BMP Buildings, Schools, M.Homes, Community Halls, Markets and Others",
+    "paid": 36404432.0
+   },
+   {
+    "code": "220902",
+    "name": "Repairs & Maintenance Annual Street Light  Maintenance",
+    "paid": 31741366.0
+   },
+   {
+    "code": "P0486",
+    "name": "MandR to Burial Grounds and Burning ghats / Electrical creamtoruim",
+    "paid": 15204434.0
+   },
+   {
+    "code": "P3799",
+    "name": "Special Development works at Ward Nos. 86, 90 ,112,113, 44, 69, 102, 176 ? Each ward Rs.1.00 Crores",
+    "paid": 9929860.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-04",
+    "paid": 9490401.0
+   },
+   {
+    "m": "2026-05",
+    "paid": 16345170.0
+   },
+   {
+    "m": "2026-06",
+    "paid": 149115808.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 112483933.0
+   },
+   {
+    "m": "2026-08",
+    "paid": 76831153.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 111193683.0
+   },
+   {
+    "m": "2026-10",
+    "paid": 54782607.0
+   },
+   {
+    "m": "2026-11",
+    "paid": 19200162.0
+   }
+  ]
+ },
+ {
+  "department": "Horticulture",
+  "payments": 70,
+  "paid": 519570785.0,
+  "heads": 14,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P3803",
+    "name": "15th Finance Commission Works [Allocation as per Annexure]",
+    "paid": 491513533.0
+   },
+   {
+    "code": "P3748",
+    "name": "CM Nava Nagarothana- Buildings, Parks, Playgrounds, Hospitals and Other Works",
+    "paid": 283234198.0
+   },
+   {
+    "code": "P0290",
+    "name": "BBMP Assets - Fencing of Vacant BMP Land (including Parks, Playgrounds and Gardens)",
+    "paid": 119799352.0
+   },
+   {
+    "code": "P3649",
+    "name": "Improvements of Madhavan Rao Park in ward No.153",
+    "paid": 14405800.0
+   },
+   {
+    "code": "P0607",
+    "name": "Fencing of BBMP Properties (Other than gardens, parks)",
+    "paid": 13755200.0
+   },
+   {
+    "code": "P3654",
+    "name": "Development of parks and playground in BTM Layout Assembly",
+    "paid": 10402300.0
+   },
+   {
+    "code": "P3215",
+    "name": "Development of New parks in New Zones  (Each zone Rs.6.CR civil works",
+    "paid": 2722900.0
+   },
+   {
+    "code": "P3292",
+    "name": "14th Finance Commission Works - Community Property Maintenance (including Parks)",
+    "paid": 1667462.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-04",
+    "paid": 69142981.0
+   },
+   {
+    "m": "2026-05",
+    "paid": 11535000.0
+   },
+   {
+    "m": "2026-06",
+    "paid": 99334264.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 26989177.0
+   },
+   {
+    "m": "2026-08",
+    "paid": 219646399.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 6985950.0
+   },
+   {
+    "m": "2026-10",
+    "paid": 66244145.0
+   },
+   {
+    "m": "2026-11",
+    "paid": 19692869.0
+   }
+  ]
+ },
+ {
+  "department": "Buildings",
+  "payments": 74,
+  "paid": 303231356.0,
+  "heads": 14,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P3285",
+    "name": "M and R of School and College buildings",
+    "paid": 84466908.0
+   },
+   {
+    "code": "P3893",
+    "name": "MPED Capital Works",
+    "paid": 59620790.0
+   },
+   {
+    "code": "P0595",
+    "name": "Zonal Buildings",
+    "paid": 47527448.0
+   },
+   {
+    "code": "P2197",
+    "name": "M and R to Head Office / Annex / Council Buildings",
+    "paid": 32859000.0
+   },
+   {
+    "code": "220404",
+    "name": "Repairs & Maintenance  Buildings Markets",
+    "paid": 18451792.0
+   },
+   {
+    "code": "P3288",
+    "name": "Construction of New building for Tailoring, Knitting and Embroidary training centre",
+    "paid": 17618511.0
+   },
+   {
+    "code": "P3492",
+    "name": "Construction of Community building at Memorial street in Bharathinagar ward No.91",
+    "paid": 12012800.0
+   },
+   {
+    "code": "22040102",
+    "name": "Maintenance of all Zonal Buildings including Nethaji subhash chandra bose/Public Utility Building",
+    "paid": 10194152.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-05",
+    "paid": 33820828.0
+   },
+   {
+    "m": "2026-06",
+    "paid": 107090790.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 21407143.0
+   },
+   {
+    "m": "2026-08",
+    "paid": 4827854.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 21666229.0
+   },
+   {
+    "m": "2026-10",
+    "paid": 69514327.0
+   },
+   {
+    "m": "2026-11",
+    "paid": 44904185.0
+   }
+  ]
+ },
+ {
+  "department": "Health",
+  "payments": 24,
+  "paid": 114983433.0,
+  "heads": 6,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P3787",
+    "name": "Construction of Pandit Deendayal Upadhyaya Children Multi speciality Hospital at Bommanahally 1st Stage",
+    "paid": 56957505.0
+   },
+   {
+    "code": "P3788",
+    "name": "Construction of Hospital at Bommanahalli Zone",
+    "paid": 22833136.0
+   },
+   {
+    "code": "P0978",
+    "name": "Const of Hospitals, Maternity Homes, Dispensary and Doctors` Quarters / Clinical Laboratories",
+    "paid": 13802660.0
+   },
+   {
+    "code": "P0462",
+    "name": "M and R of BMP Buildings other than Mkts, Health, Edu, including Swimming Pools",
+    "paid": 9865118.0
+   },
+   {
+    "code": "P3275",
+    "name": "Opening SNCU - Sick New Born Care Unit at H.Siddaiah Referral Hospital",
+    "paid": 6707446.0
+   },
+   {
+    "code": "P3572",
+    "name": "M and R of Primary health Centers",
+    "paid": 4817568.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-04",
+    "paid": 13802660.0
+   },
+   {
+    "m": "2026-06",
+    "paid": 2010118.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 11746472.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 975542.0
+   },
+   {
+    "m": "2026-10",
+    "paid": 82542641.0
+   },
+   {
+    "m": "2026-11",
+    "paid": 3906000.0
+   }
+  ]
+ },
+ {
+  "department": "Solid Waste",
+  "payments": 11,
+  "paid": 93177863.0,
+  "heads": 3,
+  "budgeted": null,
+  "top_heads": [
+   {
+    "code": "P3759",
+    "name": "Subra Bengaluru- SWM core Activity works",
+    "paid": 58485088.0
+   },
+   {
+    "code": "P3590",
+    "name": "Developmental works at  Padmanabhanagar, Rajajinagar, Malleswaram, CV Ramannagar, Basavanagudi, Chickpet, Blore South Assembly constituencies Rs.5.00 Cr each constituencies",
+    "paid": 46866529.0
+   },
+   {
+    "code": "P3747",
+    "name": "CM Nava Nagarothana- Solid Waste Management",
+    "paid": 8514440.0
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2026-06",
+    "paid": 41366274.0
+   },
+   {
+    "m": "2026-07",
+    "paid": 14566230.0
+   },
+   {
+    "m": "2026-08",
+    "paid": 7884440.0
+   },
+   {
+    "m": "2026-09",
+    "paid": 29360919.0
+   }
+  ]
+ }
+]

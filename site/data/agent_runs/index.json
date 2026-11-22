@@ -1,0 +1,12 @@
+[
+ {
+  "run_id": "20261122-231934",
+  "started": "2026-11-22T17:49:34+00:00",
+  "finished": "2026-11-22T17:53:42+00:00",
+  "mode": "ollama:mistral-nemo",
+  "llm_calls": 17,
+  "new_payments": 4184,
+  "candidates": 14,
+  "published": 5
+ }
+]

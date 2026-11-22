@@ -1,0 +1,22 @@
+{
+ "payments": 4184,
+ "paid_gross": 34150175996.0,
+ "paid_net": 31505042590.0,
+ "citywide_paid": 13052457563.0,
+ "data_through": "2026-11-09",
+ "heads": 187,
+ "wards": 615,
+ "heads_with_budget": 0,
+ "budgeted": null,
+ "paid_against_budgeted_heads": null,
+ "fy": "2026-27",
+ "fy_start": "2026-04-01",
+ "citywide_share": 0.3822,
+ "built_at": "2026-11-22T17:49:33+00:00",
+ "sources": {
+  "payments": "https://github.com/Vonter/blr-municipal-accounts",
+  "tenders": "https://github.com/Vonter/blr-tenders-bids",
+  "portal": "https://accounts.bbmp.gov.in/PublicView/?l=1",
+  "civictrace": "https://civictrace-bengaluru.vercel.app"
+ }
+}

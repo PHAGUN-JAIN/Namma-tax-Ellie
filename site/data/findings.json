@@ -1,0 +1,568 @@
+{
+ "updated": "2026-11-22T17:53:42+00:00",
+ "latest_run": "20261122-231934",
+ "findings": [
+  {
+   "id": "spike:340203:2026-10",
+   "type": "spike",
+   "entity": {
+    "kind": "head",
+    "key": "340203",
+    "label": "340203 Special Infrastructure Project Grant"
+   },
+   "score": 106.2,
+   "metrics": {
+    "month": "2026-10",
+    "paid_cr": 106.2,
+    "prior_median_cr": 11.42,
+    "ratio": 9.3
+   },
+   "run_id": "20261122-231934",
+   "generated": "2026-11-22T17:52:12+00:00",
+   "verified": true,
+   "writer": "ollama:mistral-nemo",
+   "plan_reason": "Large payment spike in October 2026 for Special Infrastructure Project Grant",
+   "investigator_notes": "Based on the query_payments check, there are no matching payments for the entity \"340203 Special Infrastructure Project Grant\" in the month of October 2026. Therefore, the paid contract value (paid_cr) of 106.2 for this entity in this month is not supported by any recorded payments.\n\nNext, let's perform the head_summary check to gather more information about the entity.",
+   "title": "Bengaluru: Special Infrastructure Project Grant in October 2026",
+   "what_happened": "In October 2026, ₹106.20 crore was paid under the Special Infrastructure Project Grant (340203). This is 9.3 times the median monthly amount paid in the previous six months (₹11.42 crore).",
+   "why_it_matters": "This large payment could indicate a significant project completion or a change in payment schedule.",
+   "ordinary_explanations": [
+    "A large project might have been completed and paid for in full.",
+    "The payment schedule might have been changed to accommodate a major project.",
+    "There could be a delay in previous payments, leading to a lump sum in October."
+   ],
+   "questions_to_ask": [
+    "What specific project(s) did this payment cover?",
+    "Was there a change in payment schedule for this budget head?"
+   ],
+   "evidence": {
+    "facts": [
+     "Budget head 340203 Special Infrastructure Project Grant paid ₹106.20 crore in October 2026.",
+     "The median for the six months before was ₹11.42 crore per month.",
+     "That is 9.3 times the usual monthly amount.",
+     "This financial year the head has 40 payments totalling ₹154.64 crore; the largest recipient, 022698 LOKESH R, got 30.0%."
+    ],
+    "bills": [
+     {
+      "bill_id": "770338",
+      "date": "2026-10-19",
+      "ward": "Lingadheeranahalli",
+      "work": "Comphrensive Development of Roads and Drains of Arterial, Sub Arterial, Priority Roads and connecting roads in Doddabida",
+      "contractor": "034151 APPAJI BUILDERS",
+      "paid_cr": 18.79,
+      "head_code": "340203",
+      "bill_type": "Running"
+     },
+     {
+      "bill_id": "771196",
+      "date": "2026-10-17",
+      "ward": "Shanthi Nagar",
+      "work": "Comphrensive Development of Roads and Drains of Arterial, Sub Arterial,  Priority Roads and connecting roads  in  Shanth",
+      "contractor": "023007 M RAMESH",
+      "paid_cr": 17.26,
+      "head_code": "340203",
+      "bill_type": "Running"
+     },
+     {
+      "bill_id": "768690",
+      "date": "2026-10-16",
+      "ward": "Uttarahalli",
+      "work": "Improvements to existing asphalted road by resurfacing with proper camber, shoulder formation, side drain improvement an",
+      "contractor": "022698 LOKESH R",
+      "paid_cr": 12.92,
+      "head_code": "340203",
+      "bill_type": "Running"
+     },
+     {
+      "bill_id": "769722",
+      "date": "2026-10-23",
+      "ward": "Dodda Nekkundi",
+      "work": "Comprhensive Development of Arterial and sub arterial and drains and other allied works in Doddanekkundhi Main road from",
+      "contractor": "022698 LOKESH R",
+      "paid_cr": 10.68,
+      "head_code": "340203",
+      "bill_type": "Running"
+     },
+     {
+      "bill_id": "772358",
+      "date": "2026-10-17",
+      "ward": "Bellanduru",
+      "work": "Resurfacing and improvements to drain and footpaths of Major roads in Munnekollala Bellanduru and panathur wards of Mara",
+      "contractor": "023007 M RAMESH",
+      "paid_cr": 9.15,
+      "head_code": "340203",
+      "bill_type": "Running"
+     },
+     {
+      "bill_id": "775579",
+      "date": "2026-10-16",
+      "ward": "Gottigere",
+      "work": "Improvements to existing asphalted road by resurfacing with proper camber, shoulder formation, side drain improvement an",
+      "contractor": "022698 LOKESH R",
+      "paid_cr": 8.16,
+      "head_code": "340203",
+      "bill_type": "Second and Final"
+     }
+    ],
+    "tool_calls": [
+     {
+      "name": "query_payments",
+      "args": {
+       "contractor": "340203 Special Infrastructure Project Grant",
+       "head_code": "340203",
+       "limit": 15,
+       "month": "2026-10"
+      },
+      "by": "llm"
+     },
+     {
+      "name": "head_summary",
+      "args": {
+       "code": "340203"
+      },
+      "by": "template"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Payments dataset (Vonter/blr-municipal-accounts)",
+     "url": "https://github.com/Vonter/blr-municipal-accounts"
+    },
+    {
+     "label": "BBMP Works Bill portal (search by bill ID)",
+     "url": "https://accounts.bbmp.gov.in/PublicView/?l=1"
+    }
+   ]
+  },
+  {
+   "id": "spike:P3812:2026-06",
+   "type": "spike",
+   "entity": {
+    "kind": "head",
+    "key": "P3812",
+    "label": "P3812 SWD Emergency Repairs Works"
+   },
+   "score": 33.35,
+   "metrics": {
+    "month": "2026-06",
+    "paid_cr": 33.35,
+    "prior_median_cr": 0.99,
+    "ratio": 33.7
+   },
+   "run_id": "20261122-231934",
+   "generated": "2026-11-22T17:53:42+00:00",
+   "verified": true,
+   "writer": "ollama:mistral-nemo",
+   "plan_reason": "Significant payment spike in June 2026 for SWD Emergency Repairs Works",
+   "investigator_notes": "**Head Summary:**\n\n- **Code:** P3812\n- **Name:** SWD Emergency Repairs Works\n- **Department:** Storm Water Drains\n- **Payments:** 21\n- **Paid CR:** 56.6\n- **Wards:** 8\n- **Contractors:** 12\n- **Budgeted CR:** None\n- **Budget Source:** None\n\n**Monthly CR:**\n- Oct 2025: 2.0\n- Nov 2025: 0.99\n- Dec 2025: 0.57\n- Jan 2026: 0.77\n- Apr 2026: 3.07\n- Jun 2026: 33.35\n- Jul 2026: 0.91\n- Aug 2026: 11.07\n- Sep 2026: 8.17\n- Oct 2026: 0.03\n\n**Top Contractors:**\n1. 024367 ASHPRA INFRA ENGINEERS PRIVATE LIMITED - Paid CR: 14.79 (26.1%)\n2. 023238 CGC INFRA PROJECTS P - Paid CR: 12.26 (21.7%)\n3. 003559 ANANDA KUMAR - Paid CR: 11.07 (19.6%)\n\n**Note:** No matching payments found for the given query.",
+   "title": "Bengaluru: P3812 SWD Emergency Repairs Works in June 2026",
+   "what_happened": "In June 2026, ₹33.35 crore was paid under the P3812 SWD Emergency Repairs Works budget head. This is significantly higher than the usual monthly amount of ₹99.0 lakh.",
+   "why_it_matters": "Such a large payment in a short period could indicate a major repair or project, but it's important for residents to understand why this happened and what it means for their services.",
+   "ordinary_explanations": [
+    "A sudden, large repair was needed due to unforeseen damage.",
+    "The corporation might have consolidated several months' worth of repairs into one payment.",
+    "There could be a change in the way emergency repairs are budgeted and paid."
+   ],
+   "questions_to_ask": [
+    "What specific emergency repairs were carried out in June 2026 that required such a large payment?",
+    "Has there been a change in the way emergency repairs are budgeted and paid, and if so, why?"
+   ],
+   "evidence": {
+    "facts": [
+     "Budget head P3812 SWD Emergency Repairs Works paid ₹33.35 crore in June 2026.",
+     "The median for the six months before was ₹99.0 lakh per month.",
+     "That is 33.7 times the usual monthly amount.",
+     "This financial year the head has 21 payments totalling ₹56.60 crore; the largest recipient, 024367 ASHPRA INFRA ENGINEERS PRIVATE LIMITED, got 26.1%."
+    ],
+    "bills": [
+     {
+      "bill_id": "726400",
+      "date": "2026-06-18",
+      "ward": "Marathahalli",
+      "work": "Package No.Flood Works MDP-08 Comprehensive development and Improvements of Roads, Drains and culverts works in Flood Af",
+      "contractor": "023238 CGC INFRA PROJECTS P",
+      "paid_cr": 7.13,
+      "head_code": "P3812",
+      "bill_type": "Running"
+     },
+     {
+      "bill_id": "716533",
+      "date": "2026-06-18",
+      "ward": "Dodda Nekkundi",
+      "work": "Package No.Flood Works MDP-03Comprehensive development and Improvements of Roads, Drains and Culverts works in Flood Aff",
+      "contractor": "024367 ASHPRA INFRA ENGINEERS PRIVATE LIMITED",
+      "paid_cr": 5.23,
+      "head_code": "P3812",
+      "bill_type": "Running"
+     },
+     {
+      "bill_id": "726401",
+      "date": "2026-06-18",
+      "ward": "Munne Kolalu",
+      "work": "Package No. Flood Works MDP 07 Comprehensive development and Improvements of Roads, Drains and culverts works in Flood A",
+      "contractor": "023238 CGC INFRA PROJECTS P",
+      "paid_cr": 5.13,
+      "head_code": "P3812",
+      "bill_type": "First and Final"
+     },
+     {
+      "bill_id": "735536",
+      "date": "2026-06-18",
+      "ward": "Garudachar Playa",
+      "work": "Package No.Flood Works MDP 04 Comprehensive development and Improvements of Roads, Drains and Culverts works in Flood Af",
+      "contractor": "024367 ASHPRA INFRA ENGINEERS PRIVATE LIMITED",
+      "paid_cr": 4.89,
+      "head_code": "P3812",
+      "bill_type": "Second and Final"
+     },
+     {
+      "bill_id": "747908",
+      "date": "2026-06-18",
+      "ward": "Hoodi",
+      "work": "Package No.Flood Works MDP02 Comprehensive development and Improvements of Roads,Drains and Culverts works in Flood Affe",
+      "contractor": "023197 VENKATACHALAPATHIM",
+      "paid_cr": 3.88,
+      "head_code": "P3812",
+      "bill_type": "Running"
+     },
+     {
+      "bill_id": "726223",
+      "date": "2026-06-18",
+      "ward": "Garudachar Playa",
+      "work": "Package No.Flood Works MDP 04 Comprehensive development and Improvements of Roads, Drains and Culverts works in Flood Af",
+      "contractor": "024367 ASHPRA INFRA ENGINEERS PRIVATE LIMITED",
+      "paid_cr": 2.5,
+      "head_code": "P3812",
+      "bill_type": "Running"
+     }
+    ],
+    "tool_calls": [
+     {
+      "name": "query_payments",
+      "args": {
+       "contractor": "P3812",
+       "head_code": "P3812",
+       "limit": 15,
+       "month": "2026-06"
+      },
+      "by": "llm"
+     },
+     {
+      "name": "head_summary",
+      "args": {
+       "code": "P3812"
+      },
+      "by": "llm"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Payments dataset (Vonter/blr-municipal-accounts)",
+     "url": "https://github.com/Vonter/blr-municipal-accounts"
+    },
+    {
+     "label": "BBMP Works Bill portal (search by bill ID)",
+     "url": "https://accounts.bbmp.gov.in/PublicView/?l=1"
+    }
+   ]
+  },
+  {
+   "id": "rush:220602:2025",
+   "type": "year_end_rush",
+   "entity": {
+    "kind": "head",
+    "key": "220602",
+    "label": "220602 Repairs & Maintenance Arterial and Sub Arterial Roads"
+   },
+   "score": 18.71,
+   "metrics": {
+    "fy": "2025-26",
+    "fy_paid_cr": 35.43,
+    "march_paid_cr": 23.39,
+    "march_share_pct": 66.0
+   },
+   "run_id": "20261122-231934",
+   "generated": "2026-11-22T17:53:24+00:00",
+   "verified": true,
+   "writer": "ollama:mistral-nemo",
+   "plan_reason": "Year-end rush of payments in 2025 for Repairs & Maintenance Arterial and Sub Arterial Roads",
+   "investigator_notes": "Here is the ward summary for Konanakunte (ward key: 225:206):\n\n- **Ward Key:** 225:206\n- **Name:** Konanakunte\n- **Numbering Scheme:** 225\n- **Office Area:** Bommanahalli zone\n- **Total Payments:** 14\n- **Total Paid (CR):** ₹2.56\n- **Unique Contractors:** 10\n\n**Paid by Department (CR):**\n- Other: ₹1.01\n- Roads & Infrastructure: ₹0.95\n- Grants & Ward Works (multi-purpose): ₹0.40\n- Electrical: ₹0.19\n\n**Top Contractors:**\n1. BOREGOWDA H B (022269): ₹0.59 (2 bills, 22.9% share)\n2. GNANENDRA MURTHY M D (022304): ₹0.43 (2 bills, 16.6% share)\n3. RAJU K J (000126): ₹0.40 (1 bill, 15.6% share)\n\nNo matching payments found for the given criteria.",
+   "title": "Arterial Road Repairs & Maintenance in FY 2025-26",
+   "what_happened": "In the financial year 2025-26, ₹35.43 crore was spent on repairs and maintenance of arterial and sub-arterial roads. Out of this, ₹23.39 crore (66.0%) was paid in March, the last month of the year.",
+   "why_it_matters": "A large share of the year's payments being made in the last month could indicate a rush to complete works or it might suggest that the spending was delayed until the end of the financial year.",
+   "ordinary_explanations": [
+    "The corporation might have planned to complete major repair works before the start of the next financial year.",
+    "There could have been a backlog of maintenance works that were addressed towards the end of the year.",
+    "It's possible that the corporation received funds late in the year, leading to a rush of spending in March."
+   ],
+   "questions_to_ask": [
+    "Could you explain why a significant portion of the repairs and maintenance works were completed in the last month of the financial year?",
+    "Were there any specific reasons for the delay in starting these works until the end of the year?"
+   ],
+   "evidence": {
+    "facts": [
+     "Budget head 220602 Repairs & Maintenance Arterial and Sub Arterial Roads paid ₹35.43 crore in financial year 2025-26.",
+     "Of that, ₹23.39 crore (66.0%) was paid in March, the last month of the year."
+    ],
+    "bills": [
+     {
+      "bill_id": "751488",
+      "date": "2026-03-02",
+      "ward": "CE Road Infra",
+      "work": "“Improvements to Roads, Drains & Footpath and Asphalting including Milling whole surface of Selected Arterial, Sub-Arter",
+      "contractor": "022283 SRINIVASA REDDY H",
+      "paid_cr": 13.31,
+      "head_code": "220602",
+      "bill_type": "Running"
+     },
+     {
+      "bill_id": "752264",
+      "date": "2026-03-27",
+      "ward": "Koramangala",
+      "work": "Comprehensive Development of Asphalt Roads, Cobble stone   Pavers, Improvements to drains, culverts and other developmen",
+      "contractor": "023007 M RAMESH",
+      "paid_cr": 10.08,
+      "head_code": "220602",
+      "bill_type": "Running"
+     }
+    ],
+    "tool_calls": [
+     {
+      "name": "query_payments",
+      "args": {
+       "contractor": "None",
+       "head_code": "220602",
+       "limit": 15,
+       "month": "2026-03",
+       "ward_key": "None"
+      },
+      "by": "llm"
+     },
+     {
+      "name": "ward_summary",
+      "args": {
+       "ward_key": "225:206"
+      },
+      "by": "llm"
+     },
+     {
+      "name": "head_summary",
+      "args": {
+       "code": "220602"
+      },
+      "by": "template"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Payments dataset (Vonter/blr-municipal-accounts)",
+     "url": "https://github.com/Vonter/blr-municipal-accounts"
+    },
+    {
+     "label": "BBMP Works Bill portal (search by bill ID)",
+     "url": "https://accounts.bbmp.gov.in/PublicView/?l=1"
+    }
+   ]
+  },
+  {
+   "id": "repeat:225:202:42edead9",
+   "type": "repeat_works",
+   "entity": {
+    "kind": "ward",
+    "key": "225:202",
+    "label": "Uttarahalli"
+   },
+   "score": 16.16,
+   "metrics": {
+    "work_orders": 2,
+    "bills": 2,
+    "total_cr": 13.47,
+    "description": "reconstruction of concrete road and rcc drain at marthas hospital road uttarahalli reconstruction of concrete road and rcc drain at church r"
+   },
+   "run_id": "20261122-231934",
+   "generated": "2026-11-22T17:53:02+00:00",
+   "verified": true,
+   "writer": "ollama:mistral-nemo",
+   "plan_reason": "Repeated works with similar descriptions in Uttarahalli ward",
+   "investigator_notes": "No relevant payments or tenders found for Uttarahalli ward 225:202.",
+   "title": "Uttarahalli: Repeated Road Reconstruction",
+   "what_happened": "In the last year, two separate work orders for road reconstruction and drain repair at different locations in Uttarahalli were paid out, totaling ₹13.47 crore.",
+   "why_it_matters": "Residents might want to check if these projects were necessary and distinct, as similar work orders could indicate potential duplication of efforts.",
+   "ordinary_explanations": [
+    "Different phases of the same project",
+    "Emergency repairs required at both locations",
+    "Miscommunication in work order descriptions"
+   ],
+   "questions_to_ask": [
+    "Were these two projects separate and necessary, or could they have been combined?",
+    "What was the reason for the similarity in work orders, and were the projects indeed distinct?"
+   ],
+   "evidence": {
+    "facts": [
+     "In ward Uttarahalli, 2 separate work orders with the same description were paid in the last 12 months, totalling ₹13.47 crore.",
+     "The description is: \"reconstruction of concrete road and rcc drain at marthas hospital road uttarahalli reconstruction of concrete road and rcc drain at church r\"."
+    ],
+    "bills": [
+     {
+      "bill_id": "721155",
+      "date": "2026-01-13",
+      "ward": "Uttarahalli",
+      "work": "Reconstruction of Concrete road and RCC Drain at Marthas Hospital road Uttarahalli, Reconstruction of Concrete road and ",
+      "contractor": "022685 RAJENDRA H B",
+      "paid_cr": 13.43,
+      "head_code": "P3158",
+      "bill_type": "First and Final"
+     },
+     {
+      "bill_id": "774921",
+      "date": "2026-10-16",
+      "ward": "Uttarahalli",
+      "work": "Reconstruction of Concrete road and RCC Drain at Marthas Hospital road Uttarahalli, Reconstruction of Concrete road and ",
+      "contractor": "005803 CIVIL EXPERTS CONSU",
+      "paid_cr": 0.03,
+      "head_code": "P3158",
+      "bill_type": "First and Final"
+     }
+    ],
+    "tool_calls": [
+     {
+      "name": "query_payments",
+      "args": {
+       "contractor": "Marthas Hospital Road Uttarahalli Reconstruction",
+       "ward_key": "225:202",
+       "limit": 15,
+       "month": "2026-04"
+      },
+      "by": "llm"
+     },
+     {
+      "name": "tenders_for",
+      "args": {
+       "corporation": "East",
+       "keyword": "Uttarahalli"
+      },
+      "by": "llm"
+     },
+     {
+      "name": "ward_summary",
+      "args": {
+       "ward_key": "225:202"
+      },
+      "by": "template"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Payments dataset (Vonter/blr-municipal-accounts)",
+     "url": "https://github.com/Vonter/blr-municipal-accounts"
+    },
+    {
+     "label": "BBMP Works Bill portal (search by bill ID)",
+     "url": "https://accounts.bbmp.gov.in/PublicView/?l=1"
+    }
+   ]
+  },
+  {
+   "id": "concentration:225:27:034151 APPAJI BUILDERS",
+   "type": "concentration",
+   "entity": {
+    "kind": "ward",
+    "key": "225:27",
+    "label": "Lingadheeranahalli"
+   },
+   "score": 16.07,
+   "metrics": {
+    "contractor": "034151 APPAJI BUILDERS",
+    "contractor_paid_cr": 22.95,
+    "ward_paid_cr": 28.09,
+    "share_pct": 81.7,
+    "contractor_bills": 2,
+    "ward_bills": 6,
+    "contractors": 4
+   },
+   "run_id": "20261122-231934",
+   "generated": "2026-11-22T17:52:48+00:00",
+   "verified": true,
+   "writer": "ollama:mistral-nemo",
+   "plan_reason": "High concentration of payments to APPAJI BUILDERS in Lingadheeranahalli ward",
+   "investigator_notes": "",
+   "title": "Lingadheeranahalli Ward Spending",
+   "what_happened": "In Lingadheeranahalli ward, one contractor, APPAJI BUILDERS, received ₹22.95 crore out of the ₹28.09 crore paid this financial year, accounting for 81.7% of the total. This is based on just 2 of the ward's 6 bills.",
+   "why_it_matters": "A large portion of the ward's budget going to one contractor might warrant a closer look.",
+   "ordinary_explanations": [
+    "The contractor might have taken on larger projects.",
+    "Other contractors might have completed their work earlier in the year."
+   ],
+   "questions_to_ask": [
+    "What were the projects APPAJI BUILDERS worked on in Lingadheeranahalli?",
+    "Were there any delays in payments to other contractors in the ward?"
+   ],
+   "evidence": {
+    "facts": [
+     "In ward Lingadheeranahalli, 034151 APPAJI BUILDERS received ₹22.95 crore of the ₹28.09 crore paid this financial year (81.7%).",
+     "That is 2 of the ward's 6 bills; 4 contractors were paid in the ward in total.",
+     "Across the city, 034151 APPAJI BUILDERS was paid ₹22.95 crore this financial year over 2 payments in 1 wards."
+    ],
+    "bills": [
+     {
+      "bill_id": "770338",
+      "date": "2026-10-19",
+      "ward": "Lingadheeranahalli",
+      "work": "Comphrensive Development of Roads and Drains of Arterial, Sub Arterial, Priority Roads and connecting roads in Doddabida",
+      "contractor": "034151 APPAJI BUILDERS",
+      "paid_cr": 18.79,
+      "head_code": "340203",
+      "bill_type": "Running"
+     },
+     {
+      "bill_id": "772064",
+      "date": "2026-10-19",
+      "ward": "Lingadheeranahalli",
+      "work": "Comphrensive Development of Roads and Drains of Arterial, Sub Arterial, Priority Roads and connecting roads in Doddabida",
+      "contractor": "034151 APPAJI BUILDERS",
+      "paid_cr": 4.17,
+      "head_code": "340203",
+      "bill_type": "Running"
+     }
+    ],
+    "tool_calls": [
+     {
+      "name": "ward_summary",
+      "args": {
+       "ward_key": "225:27"
+      },
+      "by": "llm"
+     },
+     {
+      "name": "contractor_summary",
+      "args": {
+       "name": "APPAJI BUILDERS"
+      },
+      "by": "llm"
+     },
+     {
+      "name": "contractor_summary",
+      "args": {
+       "name": "034151 APPAJI BUILDERS"
+      },
+      "by": "template"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Payments dataset (Vonter/blr-municipal-accounts)",
+     "url": "https://github.com/Vonter/blr-municipal-accounts"
+    },
+    {
+     "label": "BBMP Works Bill portal (search by bill ID)",
+     "url": "https://accounts.bbmp.gov.in/PublicView/?l=1"
+    }
+   ]
+  }
+ ]
+}

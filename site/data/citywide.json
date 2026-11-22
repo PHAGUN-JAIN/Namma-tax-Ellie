@@ -1,0 +1,50 @@
+[
+ {
+  "unit": "CE Road Infra",
+  "department": "Roads & Infrastructure",
+  "payments": 147,
+  "paid": 4567002102.0
+ },
+ {
+  "unit": "CE SWD",
+  "department": "Storm Water Drains",
+  "payments": 214,
+  "paid": 4022329174.0
+ },
+ {
+  "unit": "CE Lakes",
+  "department": "Lakes",
+  "payments": 231,
+  "paid": 1306306500.0
+ },
+ {
+  "unit": "CE Project",
+  "department": "Grants & Ward Works (multi-purpose)",
+  "payments": 64,
+  "paid": 1236463058.0
+ },
+ {
+  "unit": "CE Major Roads",
+  "department": "Roads & Infrastructure",
+  "payments": 30,
+  "paid": 1086701278.0
+ },
+ {
+  "unit": "Common",
+  "department": "Grants & Ward Works (multi-purpose)",
+  "payments": 4,
+  "paid": 673676160.0
+ },
+ {
+  "unit": "CE SWM",
+  "department": "Solid Waste",
+  "payments": 10,
+  "paid": 85293423.0
+ },
+ {
+  "unit": "JD Horticulture",
+  "department": "Horticulture",
+  "payments": 8,
+  "paid": 74685868.0
+ }
+]
