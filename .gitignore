@@ -1,0 +1,9 @@
+pipeline/.venv/
+pipeline/raw/*.parquet
+pipeline/raw/*.part
+pipeline/state/
+__pycache__/
+.DS_Store
+pipeline/raw/budgets/*
+!pipeline/raw/budgets/.gitkeep
+pipeline/raw/rti/

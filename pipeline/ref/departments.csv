@@ -1,0 +1,11 @@
+department,pattern
+Storm Water Drains,storm water|\bswd\b|\bdrain
+Lakes,\blake
+Solid Waste,\bswm\b|solid waste|garbage|bswml
+Electrical,electric|street ?light
+Horticulture,horticulture|\bpark|\btree
+Health,health|hospital|maternity
+Buildings,building|mped|school|hostel|anganwadi
+Welfare,sc/st|sc-sp|tsp|welfare|bhagyajyothi
+Roads & Infrastructure,road|asphalt|flyover|grade separator|footpath|white ?topping|junction|bridge|infra
+Grants & Ward Works (multi-purpose),grant|nagarothana|mayor|discretionary|cmidp|ward works|world bank|externally|extranally|mla|minister

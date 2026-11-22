@@ -1,0 +1,6 @@
+[project]
+name = "bob-pipeline"
+version = "0.1.0"
+description = "BOB: Bengaluru budget vs spending pipeline and Spending Auditor agent"
+requires-python = ">=3.11"
+dependencies = ["duckdb>=1.1"]
