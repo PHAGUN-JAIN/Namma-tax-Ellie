@@ -2,10 +2,12 @@
 
 > 🏆 **Winner — Special Category, Build with IBM Bob Challenge (November 2026)**
 > Team **Outsiders**
+>
+> This repository is a refined rebuild of the project we submitted to the challenge. The original submission is in a separate repository.
 
 *"Namma Tax Ellie?"* — Kannada for **"Where did our taxes go?"**
 
-The government knows a taxpayer's income, assets, spending and savings. BOB does the reverse: it shows Bengaluru's residents what their city government earns, what it spends, on what, where, and through whom — built entirely from public records.
+The government knows a taxpayer's income, assets, spending and savings. Namma Tax Ellie (BOB for short) does the reverse: it shows Bengaluru's residents what their city government earns, what it spends, on what, where, and through whom — built entirely from public records.
 
 This version covers the five city corporations of the Greater Bengaluru Authority (GBA): **Central, North, South, East and West**.
 
@@ -44,10 +46,10 @@ An AI agent runs automatically every time the data updates. It follows a seven-s
 | **Verify** | Code checks every number against the evidence and rejects any wording that implies wrongdoing. Drafts that fail go back for a rewrite (up to three attempts); if they still fail, a template is used. |
 | **Publish** | Verified findings go to the site with the bills, tool calls and sources behind them |
 
-Every run saves a full trace — anyone can see every step the agent took, every tool it called, and every number it checked.
+Every run saves a full trace. The site shows it as a plain-language timeline, then what happened to each issue (why it was picked, what was checked, which drafts were rejected and why), with the raw log underneath.
 
 **Signals scanned:**
-- A budget head paid more than its approved estimate
+- A budget head paid more than its budget estimate
 - A sharp month-over-month spending spike for a budget head
 - A large share of a head's spending falling in March (year-end rush)
 - The same work description paid more than once in a ward within 12 months
@@ -56,12 +58,13 @@ Every run saves a full trace — anyone can see every step the agent took, every
 **Guardrails built into the pipeline:**
 - Findings describe patterns and always include ordinary explanations. They never accuse a person or company.
 - The verifier checks every number in the text against the evidence. Any number that isn't in the data causes a rewrite.
-- A second check rejects any wording that implies fraud or wrongdoing — the agent describes patterns only.
+- A second check rejects any wording that implies fraud or wrongdoing ("fairness", "suspicious", "raise questions" and similar) — the agent describes patterns only.
+- A third check makes sure each finding names the ward or budget head it's about.
 - Contractor phone numbers and emails are stripped before data reaches the agent or the site.
 - The agent has no write tools — it cannot modify anything outside its own output files.
 
 ### 3. Static website
-Tabs for overview, departments, ward search, findings, and agent run traces. Every figure links to its source bill or dataset. No server needed — it's plain HTML and JavaScript reading pre-built JSON files.
+Tabs for overview, departments, ward search, findings, and agent run traces. Each finding lists the bills, data queries and sources behind it, and bill IDs can be looked up on the BBMP Works Bill portal. No server needed — it's plain HTML and JavaScript reading pre-built JSON files.
 
 ---
 
@@ -82,6 +85,16 @@ Data covers FY 2026-27 (from 1 April 2026) up to 9 November 2026.
 
 ---
 
+## What public data can and can't answer
+
+- **Answerable now:** budgets and planned income, payments to contractors by work and ward, tenders and winners, loan repayments and interest, unusual spending patterns.
+- **Answerable with effort:** actual income received, linking payments to tenders, assets owned, warranty periods on works, documented wrongdoing in CAG and Lokayukta reports.
+- **Not answerable from public data:** whether a work was actually done well, why decisions were made, who really owns a contractor firm, bribes or kickbacks. Data can show patterns associated with corruption, never corruption itself.
+
+[DATA_SOURCING.md](DATA_SOURCING.md) covers how to get each missing dataset, what's blocking it, and the RTI requests to file.
+
+---
+
 ## Known limits
 
 - **Budget figures aren't loaded yet** — the budget-vs-paid comparison and over-budget signal are inactive until budget CSV rows are entered manually.
@@ -98,7 +111,7 @@ Data covers FY 2026-27 (from 1 April 2026) up to 9 November 2026.
 |---|---|
 | Data pipeline | Python 3.11+, [uv](https://docs.astral.sh/uv/), [DuckDB](https://duckdb.org) over Parquet |
 | Agent | Plain Python — no agent framework. Tool calling, structured JSON output, deterministic fallback. |
-| LLM | [Ollama](https://ollama.com) (default `llama3.2`), schema-constrained JSON output. Compatible with `mistral-nemo` and other models. Falls back to templates when no model is running. |
+| LLM | [Ollama](https://ollama.com) (default `mistral-nemo`; `llama3.2` is about 3× faster with plainer text), schema-constrained JSON output. Falls back to templates when no model is running. |
 | Website | Static HTML + vanilla JavaScript + [Chart.js](https://www.chartjs.org). No build step, no server. |
 | Payments data | [Vonter/blr-municipal-accounts](https://github.com/Vonter/blr-municipal-accounts) — scraped from the BBMP IFMS and Works Bill portals |
 | Tenders data | [Vonter/blr-tenders-bids](https://github.com/Vonter/blr-tenders-bids) — scraped from KPPP |
@@ -108,11 +121,11 @@ Data covers FY 2026-27 (from 1 April 2026) up to 9 November 2026.
 
 ## Run it locally
 
-**Requires:** [uv](https://docs.astral.sh/uv/) · [Ollama](https://ollama.com) with `llama3.2` (optional — works offline without it)
+**Requires:** [uv](https://docs.astral.sh/uv/) · [Ollama](https://ollama.com) with `mistral-nemo` (optional — works offline without it)
 
 ```sh
-git clone https://github.com/<your-username>/bob
-cd bob/pipeline
+git clone https://github.com/PHAGUN-JAIN/Namma-tax-Ellie.git
+cd Namma-tax-Ellie/pipeline
 uv run run.py                      # fetch data, build summaries, run the agent
 uv run run.py --full               # agent rescans all signals, not just new payments
 cd ../site && python3 -m http.server 8765   # open http://localhost:8765
@@ -121,12 +134,12 @@ cd ../site && python3 -m http.server 8765   # open http://localhost:8765
 | Option | Effect |
 |---|---|
 | `BOB_LLM=none` | Offline mode — full pipeline without any LLM |
-| `BOB_MODEL=mistral-nemo` | Use a different Ollama model |
+| `BOB_MODEL=llama3.2` | Use a different Ollama model (faster, plainer text) |
 | `--refresh` | Re-download the source datasets |
 | `--max-issues N` | Max issues to investigate per run (default 5) |
 | `--max-calls N` | Max tool calls per issue (default 6) |
 
-A full run with `llama3.2` takes about 1 minute.
+A full run takes about 4–5 minutes with `mistral-nemo` and about 1–2 minutes with `llama3.2`.
 
 ### Adding budget data
 
@@ -145,6 +158,8 @@ West,P3877,Amruth Nagarothana,1500000000,bwcc-budget-2026-27.pdf,142
 
 ```
 intent.md, design.md        problem statement, design decisions and roadmap
+DATA_SOURCING.md            how to get the missing data, blockers, RTI plan
+AGENTS.md, .bob/            guidance for coding agents working on this repo
 pipeline/
   run.py                    entry point: fetch → build → agent
   fetch.py                  downloads Parquet datasets from Vonter
@@ -153,6 +168,7 @@ pipeline/
   ref/
     departments.csv         keyword rules mapping budget heads to departments
     budget.csv              hand-entered budget estimates (optional)
+  raw/budgets/              put downloaded budget book PDFs here (not committed)
   agent/
     workflow.py             detect → scan → plan → investigate → write → verify → publish
     signals.py              five rule-based signal functions
@@ -162,6 +178,7 @@ pipeline/
     llm.py                  Ollama client with structured JSON output
 site/
   index.html, app.js        static website (no build step)
+  trace.js                  agent run trace view
   data/                     generated JSON: summaries, findings, agent run traces
 ```
 
@@ -171,14 +188,14 @@ site/
 
 Full details in [design.md](design.md#roadmap).
 
-**Phase 2 — complete the government's "tax return"** *(static site, no backend)*
+**Phase 2 — complete the government's "tax return"** *(static site, no backend; data plan in [DATA_SOURCING.md](DATA_SOURCING.md))*
 Extract the five corporations' full budget books (income, salaries, debt service), add operations spending already scraped by Vonter, build one finance page per corporation, map old wards to the 369 GBA wards, and link CAG/Lokayukta findings to specific works. Add weekly automated updates via GitHub Actions.
 
 **Phase 3 — citizens fill the gaps** *(needs a small backend)*
 Residents can attach photos and a status to any paid work. An RTI helper agent drafts applications for questions the data can't answer, with exact bill IDs and work order numbers filled in. A ward chat answers questions using the same verified data tools.
 
 **Phase 4 — outcomes and other agencies**
-Sahaaya grievance trends per ward before and after works. Expand to BWSSB, BDA, BESCOM and BMRCL — each has different data availability; see [design.md](design.md#expanding-to-other-agencies) for the per-agency blockers and sequencing.
+Sahaaya grievance trends per ward before and after works. Expand to BWSSB, BDA, BESCOM and BMRCL, which each have different data availability.
 
 ---
 
