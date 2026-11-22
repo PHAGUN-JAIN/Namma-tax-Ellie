@@ -7,7 +7,7 @@
 
 *"Namma Tax Ellie?"* — Kannada for **"Where did our taxes go?"**
 
-The government knows a taxpayer's income, assets, spending and savings. Namma Tax Ellie (BOB for short) does the reverse: it shows Bengaluru's residents what their city government earns, what it spends, on what, where, and through whom — built entirely from public records.
+The government knows a taxpayer's income, assets, spending and savings. Namma Tax Ellie does the reverse: it shows Bengaluru's residents what their city government earns, what it spends, on what, where, and through whom — built entirely from public records.
 
 This version covers the five city corporations of the Greater Bengaluru Authority (GBA): **Central, North, South, East and West**.
 
@@ -25,9 +25,9 @@ None of these sources link to each other, and most residents can't realistically
 
 ---
 
-## What BOB does
+## What it does
 
-BOB has three parts that work together:
+Namma Tax Ellie has three parts that work together:
 
 ### 1. Data pipeline
 Downloads the public datasets, cleans them, removes contractors' personal contact details, and builds ward- and department-level summaries using [DuckDB](https://duckdb.org) over Parquet files.
@@ -133,8 +133,8 @@ cd ../site && python3 -m http.server 8765   # open http://localhost:8765
 
 | Option | Effect |
 |---|---|
-| `BOB_LLM=none` | Offline mode — full pipeline without any LLM |
-| `BOB_MODEL=llama3.2` | Use a different Ollama model (faster, plainer text) |
+| `ELLIE_LLM=none` | Offline mode — full pipeline without any LLM |
+| `ELLIE_MODEL=llama3.2` | Use a different Ollama model (faster, plainer text) |
 | `--refresh` | Re-download the source datasets |
 | `--max-issues N` | Max issues to investigate per run (default 5) |
 | `--max-calls N` | Max tool calls per issue (default 6) |
@@ -201,4 +201,4 @@ Sahaaya grievance trends per ward before and after works. Expand to BWSSB, BDA, 
 
 ## Data and license
 
-Payment and tender data come from the [Vonter](https://github.com/Vonter) datasets, published under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). BOB's derived data in `site/data/` is also published under ODbL. Contractor phone numbers and emails are removed before publication.
+Payment and tender data come from the [Vonter](https://github.com/Vonter) datasets, published under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Namma Tax Ellie's derived data in `site/data/` is also published under ODbL. Contractor phone numbers and emails are removed before publication.

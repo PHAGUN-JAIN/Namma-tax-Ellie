@@ -1,4 +1,4 @@
-// Namma Tax Ellie (BOB) static site. Reads precomputed JSON from ./data and renders tabs. No build step.
+// Namma Tax Ellie static site. Reads precomputed JSON from ./data and renders tabs. No build step.
 const D = {};
 const app = document.getElementById("app");
 let chart;

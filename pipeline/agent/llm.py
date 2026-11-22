@@ -1,8 +1,8 @@
 """Minimal Ollama chat client. No third-party dependencies.
 
 Configure with environment variables:
-  BOB_LLM     "ollama" (default) or "none" to force the template fallback
-  BOB_MODEL   Ollama model name (default "mistral-nemo": better writing, ~4 min per run;
+  ELLIE_LLM     "ollama" (default) or "none" to force the template fallback
+  ELLIE_MODEL   Ollama model name (default "mistral-nemo": better writing, ~4 min per run;
               "llama3.2" is ~3x faster with plainer text)
   OLLAMA_HOST base URL (default "http://localhost:11434")
 """
@@ -13,8 +13,8 @@ import urllib.error
 import urllib.request
 
 HOST = os.environ.get("OLLAMA_HOST", "http://localhost:11434").rstrip("/")
-MODEL = os.environ.get("BOB_MODEL", "mistral-nemo")
-PROVIDER = os.environ.get("BOB_LLM", "ollama")
+MODEL = os.environ.get("ELLIE_MODEL", "mistral-nemo")
+PROVIDER = os.environ.get("ELLIE_LLM", "ollama")
 
 
 class LLMUnavailable(Exception):
@@ -32,7 +32,7 @@ def _post(path: str, body: dict, timeout: int = 180) -> dict:
 def available() -> tuple[bool, str]:
     """Return (ok, reason). ok is False when the template fallback should be used."""
     if PROVIDER == "none":
-        return False, "BOB_LLM=none"
+        return False, "ELLIE_LLM=none"
     try:
         with urllib.request.urlopen(HOST + "/api/tags", timeout=3) as r:
             names = [m["name"] for m in json.loads(r.read()).get("models", [])]

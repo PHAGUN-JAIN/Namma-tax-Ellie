@@ -16,7 +16,7 @@ uv run run.py                      # fetch → build → agent (incremental)
 uv run run.py --full               # agent rescans all signals, not just new payments
 uv run run.py --refresh            # re-download source Parquet files first
 uv run run.py --skip-agent         # fetch + build only
-BOB_LLM=none uv run run.py        # offline mode: templates, no LLM needed
+ELLIE_LLM=none uv run run.py        # offline mode: templates, no LLM needed
 uv run build.py                    # rebuild site/data/*.json only (has __main__ guard)
 cd ../site && python3 -m http.server 8765   # serve the static site
 ```
@@ -36,10 +36,10 @@ Use `signals._q(value)` (or the local `_q`) for all DuckDB string interpolation 
 Use `_cr(value)` from `agent/signals.py` (also re-exported from `agent/tools.py`). `CR = 1e7`. Never output raw rupee amounts in findings or JSON.
 
 ### LLM provider is Ollama only (default `mistral-nemo`)
-`agent/llm.py` talks to a local Ollama instance. Control via env vars: `BOB_LLM=none` (template fallback), `BOB_MODEL=<name>`, `OLLAMA_HOST=<url>`. Raises `llm.LLMUnavailable` on failure — callers must catch it and fall back to `use_llm=False`. mistral-nemo sometimes emits tool calls as `[TOOL_CALLS][...]` text; `llm._recover_text_tool_calls` converts these into structured calls.
+`agent/llm.py` talks to a local Ollama instance. Control via env vars: `ELLIE_LLM=none` (template fallback), `ELLIE_MODEL=<name>`, `OLLAMA_HOST=<url>`. Raises `llm.LLMUnavailable` on failure — callers must catch it and fall back to `use_llm=False`. mistral-nemo sometimes emits tool calls as `[TOOL_CALLS][...]` text; `llm._recover_text_tool_calls` converts these into structured calls.
 
 ### Agent workflow is always completable offline
-The pipeline never requires an LLM. Steps 3–5 (plan/investigate/write) fall back to `agent/templates.py` when `BOB_LLM=none` or Ollama is unreachable. `findings.json` is always produced.
+The pipeline never requires an LLM. Steps 3–5 (plan/investigate/write) fall back to `agent/templates.py` when `ELLIE_LLM=none` or Ollama is unreachable. `findings.json` is always produced.
 
 ### Verify step checks numbers and wording
 `agent/verify.py`: `check()` rejects numbers not present in the evidence; `insinuations()` rejects words that suggest wrongdoing (`INSINUATING` list); `mentions_entity()` requires the ward or head to be named. Add new banned phrases to `INSINUATING`, not to prompts only. Planner reasons and investigator notes go through the same checks (`workflow._clean`) before they reach `findings.json`.
@@ -54,7 +54,7 @@ Format: `"<type>:<entity_key>[:<extra>]"` (e.g. `overspend:P3877`, `spike:P3877:
 `FY_START = "2026-04-01"` and `FY_LABEL = "2026-27"` live in `db.py`. When writing SQL for FY filtering use `date >= DATE '{db.FY_START}'`.
 
 ### No tests exist
-There is no test suite. Validate changes by running `BOB_LLM=none uv run run.py` from `pipeline/` and checking that `site/data/findings.json` and other JSON files are produced without errors.
+There is no test suite. Validate changes by running `ELLIE_LLM=none uv run run.py` from `pipeline/` and checking that `site/data/findings.json` and other JSON files are produced without errors.
 
 ## Code style (inferred from codebase)
 - Module-level docstring on every file explaining its responsibility

@@ -1,4 +1,4 @@
-# BOB: Design
+# Namma Tax Ellie: Design
 
 This design targets a working build in about 30 minutes for the challenge. The theme is agentic multi-step workflow execution. Anything that doesn't fit that time box is listed under [Roadmap](#roadmap).
 
@@ -26,7 +26,7 @@ These findings come from querying the Vonter datasets on 2026-11-22.
 - **Tenders** ([blr-tenders-bids](https://github.com/Vonter/blr-tenders-bids)): the `department` field names each corporation directly (e.g. "Bengaluru West City Corporation").
 - **Budget books**: PDFs on OpenCity. The site blocks scripted downloads (HTTP 403), so the files have to be downloaded manually into `pipeline/raw/budgets/`.
 
-Both datasets are under ODbL with share-alike, so BOB's derived data is published under ODbL too.
+Both datasets are under ODbL with share-alike, so Namma Tax Ellie's derived data is published under ODbL too.
 
 ## Architecture
 
@@ -72,7 +72,7 @@ The agent runs after the aggregates are built. It works through these steps, and
 - `ward_summary(ward)`: totals by department and the top works in that ward.
 - `tenders_for(corporation, department)`: recent tenders and their values.
 
-**LLM provider:** `agent/llm.py` talks to a local Ollama model (default `mistral-nemo`; `llama3.2` is faster but writes plainer text), using schema-constrained JSON output. If Ollama isn't running or `BOB_LLM=none` is set, steps 3–5 fall back to templates: the top-scored signals are investigated with fixed queries and written from fixed sentence templates. The pipeline always completes, and the demo works offline.
+**LLM provider:** `agent/llm.py` talks to a local Ollama model (default `mistral-nemo`; `llama3.2` is faster but writes plainer text), using schema-constrained JSON output. If Ollama isn't running or `ELLIE_LLM=none` is set, steps 3–5 fall back to templates: the top-scored signals are investigated with fixed queries and written from fixed sentence templates. The pipeline always completes, and the demo works offline.
 
 **Guardrails:**
 - Findings describe patterns and list ordinary explanations alongside them. They never accuse a person or company.
@@ -156,7 +156,7 @@ This sets the boundary for every later phase. Citizens' questions fall into thre
 - Who really owns a contractor firm, and any links to officials or politicians. Many contractors are individuals or sole proprietors with no public ownership records.
 - Bribes and kickbacks. These are never recorded. Data shows patterns associated with corruption, never corruption itself.
 
-Group 1 is BOB's core. Group 2 is worked through phase by phase. Group 3 is handled by citizen reports and RTI (Phase 3), not by claims from data.
+Group 1 is Namma Tax Ellie's core. Group 2 is worked through phase by phase. Group 3 is handled by citizen reports and RTI (Phase 3), not by claims from data.
 
 ## Roadmap
 
@@ -185,7 +185,7 @@ Phase 3 adds a small backend (serverless functions and a database) next to the s
 
 **RTI helper agent**
 - When a question falls in group 2 or 3 (for example, "Was the work on this bill inspected?"), the agent drafts an RTI application under the RTI Act 2005. The draft names the right public authority and Public Information Officer, cites the exact bill ID, work order number, and budget head, and asks for specific documents (measurement book, completion certificate, inspection report).
-- The citizen reviews, signs, and files it themselves. BOB never files on their behalf.
+- The citizen reviews, signs, and files it themselves. Namma Tax Ellie never files on their behalf.
 - Citizens can upload replies (optional). The agent extracts the answer and attaches it to the relevant work as a new source, which moves that question from group 3 to group 1.
 - This is a multi-step agent workflow: detect the gap → identify the authority → draft → (citizen files) → track deadlines (30 days, then first appeal) → ingest the reply.
 
@@ -202,7 +202,7 @@ Phase 3 adds a small backend (serverless functions and a database) next to the s
 
 ## Expanding to other agencies
 
-The five GBA corporations are BOB's starting point because machine-readable payment data already exists for them (Vonter's scraped Parquet files). Every other major agency in Bengaluru has a different data situation. This section documents what each one would take.
+The five GBA corporations are Namma Tax Ellie's starting point because machine-readable payment data already exists for them (Vonter's scraped Parquet files). Every other major agency in Bengaluru has a different data situation. This section documents what each one would take.
 
 ### Why expanding is not straightforward
 

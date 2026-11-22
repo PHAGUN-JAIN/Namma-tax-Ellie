@@ -3,8 +3,8 @@
   uv run run.py                 incremental: investigate only what changed since the last run
   uv run run.py --full          rescan everything
   uv run run.py --refresh       re-download the source datasets first
-  BOB_LLM=none uv run run.py    force the offline template mode
-  BOB_MODEL=mistral-nemo ...    use a different Ollama model
+  ELLIE_LLM=none uv run run.py    force the offline template mode
+  ELLIE_MODEL=mistral-nemo ...    use a different Ollama model
 """
 import argparse
 

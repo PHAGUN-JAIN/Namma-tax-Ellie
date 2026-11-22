@@ -11,7 +11,7 @@ This file provides guidance to agents when writing or modifying code in this rep
 - **New signals must follow the signal dict schema exactly**: `{id, type, entity: {kind, key, label}, metrics, score, sample_bills}`. Missing keys will cause `KeyError` in `workflow.py:_compact()`.
 - **Signal IDs must be stable and unique**: use format `"<type>:<entity_key>[:<extra>]"`. They are used for dedup in `findings.json`.
 - **Do not add file-backed DuckDB connections.** `db.connect()` returns in-memory only; the views depend on Parquet files at `RAW/`.
-- **`findings.json` must remain valid after every run.** `publish()` merges old findings — write tests by running `BOB_LLM=none uv run run.py` and checking the file parses.
+- **`findings.json` must remain valid after every run.** `publish()` merges old findings — write tests by running `ELLIE_LLM=none uv run run.py` and checking the file parses.
 - **Use `ensure_ascii=False`** in every `json.dumps` call that may touch Kannada text (findings, templates, run traces).
 - **`uv run` from `pipeline/`** — there is no `pyproject.toml` at the repo root; running `uv run` from the wrong directory will fail.
 - **New agent tools must be added to both `FUNCS` and `SCHEMAS`** in `agent/tools.py`. The LLM uses `SCHEMAS` for structured calling; `FUNCS` is used by `tools.call()`.

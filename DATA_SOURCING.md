@@ -1,6 +1,6 @@
 # Data sourcing plan
 
-How BOB can get the data it doesn't have yet, what's blocking each source, and what to do about it.
+How Namma Tax Ellie can get the data it doesn't have yet, what's blocking each source, and what to do about it.
 
 All checks below were run on 2026-11-22. Facts marked **(verified)** were checked against the live source or dataset. Facts marked **(to verify)** are leads that haven't been tested yet.
 
@@ -10,7 +10,7 @@ All checks below were run on 2026-11-22. Facts marked **(verified)** were checke
 - **Be polite to government portals.** At most one request per second, cache everything, and re-fetch only what changed.
 - **Keep the source for every number:** a URL, a document and page, or an RTI reply reference.
 - **Keep personal data out:** no contractor phone numbers, emails, bank accounts or GSTINs on the public site.
-- **Respect licenses.** The Vonter datasets are ODbL with share-alike, so BOB's derived data is ODbL too.
+- **Respect licenses.** The Vonter datasets are ODbL with share-alike, so Namma Tax Ellie's derived data is ODbL too.
 
 ## Summary
 
