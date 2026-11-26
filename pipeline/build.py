@@ -37,10 +37,28 @@ def build(con) -> dict:
         FROM pay
     """)[0]
     b = rows(con, """
-        SELECT count(*) AS heads_with_budget, sum(b.budgeted) AS budgeted,
+        WITH mapped AS (
+            SELECT DISTINCT budget_head_code FROM read_csv(
+                '{REF_CSV}', header=true, all_varchar=true)
+        ),
+        budget_dedup AS (
+            SELECT budget_head_code,
+                   sum(TRY_CAST(budget_estimate AS DOUBLE)) AS budgeted
+            FROM read_csv('{REF_CSV}', header=true, all_varchar=true)
+            GROUP BY 1
+        )
+        SELECT count(DISTINCT b.budget_head_code) AS heads_with_budget,
+               sum(b.budgeted) AS budgeted,
                sum(p.paid) AS paid_against_budgeted_heads
-        FROM budget b LEFT JOIN (SELECT head_code, sum(gross_amount) paid FROM pay GROUP BY 1) p USING (head_code)
-    """)[0]
+        FROM budget_dedup b
+        LEFT JOIN (
+            SELECT cx.budget_head_code, sum(py.gross_amount) AS paid
+            FROM read_csv('{CX_CSV}', header=true, all_varchar=true) cx
+            JOIN pay py ON cx.payment_head_code = py.head_code
+            GROUP BY 1
+        ) p ON b.budget_head_code = p.budget_head_code
+    """.replace('{REF_CSV}', str(db.REF / 'budget.csv'))
+       .replace('{CX_CSV}', str(db.REF / 'head_crosswalk.csv')))[0]
     summary.update(b)
     summary.update(
         fy=db.FY_LABEL,
@@ -53,8 +71,10 @@ def build(con) -> dict:
 
     heads = rows(con, """
         SELECT p.head_code AS code, any_value(p.head_name) AS name, mode(p.department) AS department,
-               count(*) AS payments, sum(p.gross_amount) AS paid, any_value(b.budgeted) AS budgeted,
-               any_value(b.source) AS budget_source
+               count(*) AS payments, sum(p.gross_amount) AS paid,
+               any_value(b.budgeted) AS budgeted,
+               any_value(b.source) AS budget_source,
+               any_value(b.confidence) AS budget_confidence
         FROM pay p LEFT JOIN budget b USING (head_code)
         GROUP BY 1 ORDER BY paid DESC
     """)

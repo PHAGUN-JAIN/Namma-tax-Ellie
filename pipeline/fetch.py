@@ -23,6 +23,12 @@ def main(force: bool = False) -> None:
         urllib.request.urlretrieve(url, tmp)
         tmp.replace(dest)
 
+    import fetch_budget
+    fetch_budget.build_budget_csv(force=force)
+
+    import build_crosswalk
+    build_crosswalk.build_crosswalk(force=force)
+
 
 if __name__ == "__main__":
     main(force="--force" in sys.argv)

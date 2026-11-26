@@ -85,15 +85,43 @@ def connect() -> duckdb.DuckDBPyConnection:
         WHERE gross_amount IS NOT NULL
     """)
     con.sql(f"CREATE VIEW pay AS SELECT * FROM pay_all WHERE date >= DATE '{FY_START}'")
-    con.sql(f"""
-        CREATE VIEW budget AS
-        SELECT budget_head_code AS head_code,
-               any_value(budget_head_name) AS head_name,
-               sum(TRY_CAST(budget_estimate AS DOUBLE)) AS budgeted,
-               string_agg(DISTINCT source_pdf || ' p.' || page, '; ') AS source
-        FROM read_csv('{REF / "budget.csv"}', header=true, all_varchar=true)
-        GROUP BY 1
-    """)
+    crosswalk_path = REF / "head_crosswalk.csv"
+    if crosswalk_path.exists() and crosswalk_path.stat().st_size > 100:
+        con.sql(f"""
+            CREATE VIEW budget AS
+            WITH crosswalk AS (
+                SELECT payment_head_code AS head_code,
+                       budget_head_code,
+                       TRY_CAST(confidence AS DOUBLE) AS confidence
+                FROM read_csv('{crosswalk_path}', header=true, all_varchar=true)
+            ),
+            budget_raw AS (
+                SELECT budget_head_code,
+                       any_value(budget_head_name) AS head_name,
+                       sum(TRY_CAST(budget_estimate AS DOUBLE)) AS budgeted,
+                       string_agg(DISTINCT source_pdf || ' p.' || page, '; ') AS source
+                FROM read_csv('{REF / "budget.csv"}', header=true, all_varchar=true)
+                GROUP BY 1
+            )
+            SELECT c.head_code,
+                   b.head_name,
+                   b.budgeted,
+                   b.source,
+                   c.confidence
+            FROM crosswalk c
+            JOIN budget_raw b ON c.budget_head_code = b.budget_head_code
+        """)
+    else:
+        con.sql(f"""
+            CREATE VIEW budget AS
+            SELECT budget_head_code AS head_code,
+                   any_value(budget_head_name) AS head_name,
+                   sum(TRY_CAST(budget_estimate AS DOUBLE)) AS budgeted,
+                   string_agg(DISTINCT source_pdf || ' p.' || page, '; ') AS source,
+                   1.0 AS confidence
+            FROM read_csv('{REF / "budget.csv"}', header=true, all_varchar=true)
+            GROUP BY 1
+        """)
     con.sql(f"""
         CREATE VIEW tenders AS
         SELECT source, tender_number, title, category, status_label, published_at,

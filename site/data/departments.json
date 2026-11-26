@@ -4,7 +4,7 @@
   "payments": 1565,
   "paid": 12957320422.0,
   "heads": 25,
-  "budgeted": null,
+  "budgeted": 648015125000.0,
   "top_heads": [
    {
     "code": "P3726",
@@ -87,7 +87,7 @@
   "payments": 915,
   "paid": 10713930202.0,
   "heads": 16,
-  "budgeted": null,
+  "budgeted": 351713390000.0,
   "top_heads": [
    {
     "code": "P3877",
@@ -170,7 +170,7 @@
   "payments": 230,
   "paid": 4517240004.0,
   "heads": 12,
-  "budgeted": null,
+  "budgeted": 82327300000.0,
   "top_heads": [
    {
     "code": "P3879",
@@ -253,7 +253,7 @@
   "payments": 333,
   "paid": 1616953942.0,
   "heads": 71,
-  "budgeted": null,
+  "budgeted": 3063383550000.0,
   "top_heads": [
    {
     "code": "P2415",
@@ -336,7 +336,7 @@
   "payments": 245,
   "paid": 1467182292.0,
   "heads": 22,
-  "budgeted": null,
+  "budgeted": 327456312000.0,
   "top_heads": [
    {
     "code": "P3918",
@@ -352,6 +352,11 @@
     "code": "P2741",
     "name": "Improvements of Lakes under GoK Grants",
     "paid": 121761801.0
+   },
+   {
+    "code": "400301",
+    "name": "Parks and Gardens",
+    "paid": 53573092.0
    },
    {
     "code": "221802",
@@ -372,11 +377,6 @@
     "code": "340305",
     "name": "Eastern Periphery Bund Improvement and Desilting of Ulsoor Lake Bed, Bengaluru Ward 121",
     "paid": 41427415.0
-   },
-   {
-    "code": "P3781",
-    "name": "Development of Hulimavu Lake 1st Stage",
-    "paid": 35847904.0
    }
   ],
   "monthly": [
@@ -419,7 +419,7 @@
   "payments": 163,
   "paid": 1297142780.0,
   "heads": 6,
-  "budgeted": null,
+  "budgeted": 90733626000.0,
   "top_heads": [
    {
     "code": "P1878",
@@ -488,7 +488,7 @@
   "payments": 554,
   "paid": 549442917.0,
   "heads": 19,
-  "budgeted": null,
+  "budgeted": 323676400000.0,
   "top_heads": [
    {
     "code": "P1828",
@@ -571,7 +571,7 @@
   "payments": 70,
   "paid": 519570785.0,
   "heads": 14,
-  "budgeted": null,
+  "budgeted": 322899200000.0,
   "top_heads": [
    {
     "code": "P3803",
@@ -654,7 +654,7 @@
   "payments": 74,
   "paid": 303231356.0,
   "heads": 14,
-  "budgeted": null,
+  "budgeted": 272825300000.0,
   "top_heads": [
    {
     "code": "P3285",
@@ -733,7 +733,7 @@
   "payments": 24,
   "paid": 114983433.0,
   "heads": 6,
-  "budgeted": null,
+  "budgeted": 161199600000.0,
   "top_heads": [
    {
     "code": "P3787",
@@ -798,7 +798,7 @@
   "payments": 11,
   "paid": 93177863.0,
   "heads": 3,
-  "budgeted": null,
+  "budgeted": 161199600000.0,
   "top_heads": [
    {
     "code": "P3759",

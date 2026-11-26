@@ -1,5 +1,15 @@
 [
  {
+  "run_id": "20261127-000955",
+  "started": "2026-11-26T18:39:55+00:00",
+  "finished": "2026-11-26T18:40:00+00:00",
+  "mode": "template (ELLIE_LLM=none)",
+  "llm_calls": 0,
+  "new_payments": 0,
+  "candidates": 0,
+  "published": 0
+ },
+ {
   "run_id": "20261122-231934",
   "started": "2026-11-22T17:49:34+00:00",
   "finished": "2026-11-22T17:53:42+00:00",
